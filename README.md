@@ -1,5 +1,8 @@
 # Redactly
 
+> **GitHub topics (pendientes de añadir):** `firebase`, `firebase-ai`, `gemini`, `ai`, `redaction`, `hackathon`
+
+
 Privacy-first screenshot assistant built on **Firebase AI Logic hybrid inference**
 for **#BuildHybridAI 2026**.
 
